@@ -20,6 +20,7 @@
 ####中野
 - [Tsui-teru!](http://r.gnavi.co.jp/b089202/)(ディナー)
 - [ぢどり屋](http://tabelog.com/tokyo/A1319/A131902/13028734/)(ランチ/ディナー)
+- [マグロマート](http://tabelog.com/tokyo/A1319/A131902/13138599/)(ディナー)
 
 ####高円寺
 - [バーン・イーサン](http://baan-esaan.com/)(ランチ/ディナー)
