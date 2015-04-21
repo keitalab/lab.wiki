@@ -1,0 +1,9 @@
+- http://www.amazon.co.jp/いいデザイナーは、見ためのよさから考えない-星海社新書-有馬-トモユキ/dp/4061385623/ref=sr_1_1?s=books&ie=UTF8&qid=1429632358&sr=1-1&keywords=有馬トモユキ
+- http://www.amazon.co.jp/デザイン思考の道具箱-イノベーションを生む会社のつくり方-ハヤカワ・ノンフィクション文庫-奥出-直人/dp/4150503982/ref=sr_1_1?s=books&ie=UTF8&qid=1429632678&sr=1-1&keywords=デザイン思考の道具箱
+    - この分野だと読みやすい
+- http://www.amazon.co.jp/時速２５０ｋｍのシャトルが見える～トップアスリート１６人の身体論～-光文社新書-佐々木-正人-ebook/dp/B00KS3F0KO/ref=sr_1_12?s=books&ie=UTF8&qid=1429632719&sr=1-12&keywords=佐々木正人
+- http://www.amazon.co.jp/イシューからはじめよ-―-知的生産の「シンプルな本質」-安宅和人-ebook/dp/B00MTL340G/ref=sr_1_1?ie=UTF8&qid=1429632779&sr=8-1&keywords=Issue
+- http://www.amazon.co.jp/素人のように考え、玄人として実行する―問題解決のメタ技術-PHP文庫-金出-武雄/dp/4569662870/ref=sr_1_2?ie=UTF8&qid=1429632814&sr=8-2&keywords=金出
+    - ↑研究室にもおいてます
+- http://www.amazon.co.jp/アラン・ケイ-Ascii-books-ケイ-アラン・C/dp/4756101070/ref=sr_1_1?ie=UTF8&qid=1429633041&sr=8-1&keywords=アランケイ
+    - この本読むと発想と実装がつながる感
