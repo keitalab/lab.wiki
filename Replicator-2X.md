@@ -1,0 +1,9 @@
+# MakerBot Replicator 2X
+
+小さい方の3Dプリンタ。カウンターの端にある。フィラメントが二種類使える。http://store.makerbot.com/replicator2x
+
+## トラブルシューティング
+### フィラメントの出が悪い
+[![Gyazo](http://i.gyazo.com/2f7df1785eda55e6e04f8fdff101f36b.png)](http://gyazo.com/2f7df1785eda55e6e04f8fdff101f36b)
+
+これを使ってフィラメントを送り出すギア部分を掃除する。
