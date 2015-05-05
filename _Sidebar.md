@@ -1,2 +1,3 @@
 - **[3Dプリンタ](3DPrinter)**
-    - [Replicator Z18](Replicator Z18)
+    - [Replicator Z18](Replicator-Z18)
+    - [Replicator 2X](Replicator-2X)
