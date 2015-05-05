@@ -1,4 +1,5 @@
 # MakerBot Replicator 2X
+![](http://www.makerbot.com/mb-images/homepage/bots/rep2x-small.png)
 
 小さい方の3Dプリンタ。カウンターの端にある。フィラメントが二種類使える。http://store.makerbot.com/replicator2x
 
