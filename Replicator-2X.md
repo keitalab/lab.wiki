@@ -3,6 +3,10 @@
 
 小さい方の3Dプリンタ。カウンターの端にある。フィラメントが二種類使える。http://store.makerbot.com/replicator2x
 
+## TIPS
+
+本来のカプトンテープを使わずに2mmのガラスプレート+糊を使う
+
 ## トラブルシューティング
 ### フィラメントの出が悪い
 [![Gyazo](http://i.gyazo.com/2f7df1785eda55e6e04f8fdff101f36b.png)](http://gyazo.com/2f7df1785eda55e6e04f8fdff101f36b)
