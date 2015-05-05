@@ -1,4 +1,7 @@
 # MakerBot Replicator Z18
+![](http://brule.co.jp/bruleImages/inline/main-z18.png)
+
+
 大きい方の3Dプリンタ。レーザーカッターの隣にある。フィラメントは一種類しか使えないけど大きい物が出せて便利。
 http://store.makerbot.com/replicator-z18
 
