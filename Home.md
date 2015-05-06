@@ -6,3 +6,4 @@
 ## コメント欄
 - たしかにそうですね
 - tst
+- slackbot test
