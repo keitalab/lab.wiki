@@ -42,5 +42,6 @@ Z18のExtruder(フィラメントを溶かして出す部分)は着脱可能。�
 
 ## Build Plate Seat
 
-- [BuildTalkに張り替えた](http://www.amazon.co.jp/dp/B00VYCK6G6/)　2015/5/9
+- [BuildTalk](http://www.amazon.co.jp/dp/B00VYCK6G6/)に張り替えた　2015/5/9
+
 やや高価なのだけど、これはそんなに特殊な素材なのだろうか。代替品はハンズにもありそうな気がしてしまう。
