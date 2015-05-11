@@ -46,7 +46,10 @@
   - 彫刻したいときは「_line」なしで「xxx.pdf」で保存
 
 # Tortecのレーザーカッターについて
-- 1209にあるレーザーカッター
+- 1209にある
+- [http://www.troteclaser.com/ja-JP/Laser-Machines/Compact/Pages/Speedy100.aspx](Trotec Speedy 100)
+- 605mm x 305mm
+![](http://www.troteclaser.com/ja-JP/Laser-Machines/Compact/SlideshowSpeedy100/Speedy100と集塵装置.jpg)
 
 ## 注意事項
 - ヘッドクラッシュに注意
