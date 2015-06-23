@@ -5,6 +5,7 @@
     - https://twitter.com/100kw/status/611493436470898689
     - https://twitter.com/100kw/status/611494365534404608
 - "インターネットは遅い"　　―　 原健太
+- "迷走するにはまだ早い"　　―　 渡邊恵太
 
 ## GRAY
 - スライド職人
