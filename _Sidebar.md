@@ -2,3 +2,4 @@
     - [Replicator Z18](Replicator-Z18)
     - [Replicator 2X](Replicator-2X)
 - [レーザーカッター](LaserCutter)
+- [Slack](slack)
