@@ -13,7 +13,8 @@
 - ※SDカード　USBアダプタ（パソコンが認識しない場合はこれを利用）
 
 # 導入
-- 1.Raspberry piのOSを導入するためのツール「NOOBS」を” https://www.raspberrypi.org/downloads/ ”からダウンロードし、展開する。（かなり時間かかる場合がある）
+- 1.Raspberry piのOSを導入するためのツール「NOOBS」を https://www.raspberrypi.org/downloads/ からダウンロードし、展開する。（かなり時間かかる場合がある）
+    - http://ftp.jaist.ac.jp/pub/raspberrypi/raspbian/images/ が日本のミラーサイトなのでここから落とすと速いです
 - 2.フォーマットされたmicroSDに展開してできた中身をそのまますべてコピーする。
 - 3.写真のように接続する。すべてのケーブル等を接続したら、最後にmicro USBを接続し電源を入れる。
 - 4.Raspberry piの絵がサブディスプレイ画面に表示されたら成功。（出力されなければ何か間違っている）。
